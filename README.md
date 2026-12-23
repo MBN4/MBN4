@@ -49,7 +49,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/sect-rhythm-dark.svg"><img src="./cards/sect-rhythm-light.svg" alt="A week in commits" width="100%"></picture>
 </div>
 <div align="center">
-<a href="https://linkedin.com/in/bilal-nadeem"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/sect-cta-dark.svg"><img src="./cards/sect-cta-light.svg" alt="Let&#x27;s build something remarkable" width="100%"></picture></a>
+<a href="https://www.linkedin.com/in/bilal-nadeem-2016833a7/"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/sect-cta-dark.svg"><img src="./cards/sect-cta-light.svg" alt="Let&#x27;s build something remarkable" width="100%"></picture></a>
 </div>
 <!-- extras2:end -->
 
@@ -57,5 +57,5 @@
 </div>
 
 <p align="center">
-<a href="https://github.com/MBN4">github.com/MBN4</a> &nbsp;/&nbsp; <a href="https://linkedin.com/in/bilal-nadeem">linkedin</a>
+<a href="https://github.com/MBN4">github.com/MBN4</a> &nbsp;/&nbsp; <a href="https://www.linkedin.com/in/bilal-nadeem-2016833a7/">linkedin</a>
 </p>

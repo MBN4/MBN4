@@ -11,7 +11,7 @@ FONTS = os.path.join(ROOT, "fonts")
 # ==============================================================================
 # ⚙️ EDIT YOUR SHOWCASE & LINKS HERE ANYTIME
 # ==============================================================================
-LINKEDIN_URL = "https://linkedin.com/in/bilal-nadeem"   # <-- PASTE YOUR LINKEDIN HERE
+LINKEDIN_URL = "https://www.linkedin.com/in/bilal-nadeem-2016833a7/"   # <-- PASTE YOUR LINKEDIN HERE
 PORTFOLIO_URL = "https://github.com/MBN4"
 
 # Add, edit, or remove projects here (supports 2, 3, or 4 projects dynamically)
